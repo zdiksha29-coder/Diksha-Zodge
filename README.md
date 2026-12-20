@@ -2,6 +2,8 @@
 
 Product Manager exploring the intersection of **AI, analytics, workflow automation, and user-centered digital products**.
 
+[LinkedIn](https://www.linkedin.com/in/diksha-zodge-43376411b) · [Google Scholar](https://scholar.google.com/citations?user=BEokzGMAAAAJ&hl=en)
+
 This repository brings together selected apps, prototypes, dashboards, and design explorations built with tools such as Lovable, Google AI Studio, Google Stitch, Glide, Make.com, Airtable, and Groq.
 
 ## Featured projects
@@ -26,6 +28,11 @@ Across these projects, I focus on:
 ## About
 
 I am a Product Manager at bp with a background in chemical engineering, data science, analytics, and industrial digital solutions. I am interested in building practical AI-powered products and translating complex business problems into useful digital experiences.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/diksha-zodge-43376411b)
+- [Google Scholar](https://scholar.google.com/citations?user=BEokzGMAAAAJ&hl=en)
 
 ## Project links
 
